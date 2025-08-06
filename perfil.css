@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: gray;
+}
+
+
+.square_main{
+    z-index: 0;
+    display: flex;
+    position: relative;
+    margin-top: 15vh;
+    justify-self: center;
+    width: 17vw;
+    height: 60vh;
+    background: linear-gradient(to bottom, #32312F, #C9B097);
+}
+
+.square_main .icon_square{
+    background-color: #433D35;
+    width: 20vw;
+    height: 20vh;
+}
+
+.square_main .icon_square .usuario{
+    height: 12vh;
+    margin-top: 2.5vh;
+    margin-left: 10vh;
+}
+
+.square_main .icon_square .username{
+    background-color: #433D35;
+    margin-left: 12vh;
+}
+
+.square_main .opcoes{
+    position: absolute;
+    margin-top: 22vh;
+    font-size: 2.5vh;
+    font-size: 2.5vw;
+    z-index: 0;
+}
+
+.square_main .opcoes .cart{
+    font-style: none;
+    margin-bottom: 2vh;
+}
+
+nav a{
+    color: black;
+    text-decoration: none;
+}

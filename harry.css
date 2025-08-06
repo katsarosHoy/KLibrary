@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #454545;
+  overflow-x: hidden;
+}
+
+.square_header {
+  background-color: #2D2727;
+  width: 100vw;
+  height: 15vh;
+  z-index: 0;
+  display: flex;
+  align-items: center;
+  position: relative;
+  color: white;
+}
+
+.square_header .Titulo {
+  font-size: 5vh;
+  font-size: 5vw;
+  padding-left: 1.5vw;
+  z-index: 1;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+}
+
+.square_header .Recomendados {
+  position: relative;
+  margin-left: 45vw;
+  font-size: 2.5vh;
+  font-size: 2.5vw;
+}
+
+.square_header .Categorias {
+  margin-left: 2vw;
+  position: relative;
+  font-size: 2.5vh;
+  font-size: 2.5vw;
+}
+
+.square_site {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2vw;
+  padding: 5vh 5vw;
+}
+
+.square_livro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.capa_livro {
+  width: 12vw;
+  height: auto;
+  border-radius: 5px;
+  margin-bottom: 1vh;
+}
+
+.botao_detalhe {
+  width: 7vw;
+  height: 4vh;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.square_descricao {
+  width: 60vw;
+  background-color: #353030;
+  padding: 2vh 2vw;
+  border-radius: 10px;
+}
+
+.texto_livro {
+  color: white;
+  font-size: 1.8vh;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+@media (max-width: 600px) {
+  .square_header {
+    height: 12vh;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 1vh;
+    gap: 0.5vh;
+  }
+
+  .square_header .Titulo {
+    font-size: 6vw;
+    padding-left: 2vw;
+  }
+
+  .square_header .Recomendados,
+  .square_header .Categorias {
+    font-size: 3.5vw;
+    margin-left: 0;
+  }
+
+  .square_site {
+    flex-direction: column;
+    align-items: center;
+    padding: 3vh 3vw;
+  }
+
+  .capa_livro {
+    width: 35vw;
+  }
+
+  .botao_detalhe {
+    width: 30vw;
+    height: 5vh;
+    font-size: 3.5vw;
+  }
+
+  .square_descricao {
+    width: 90vw;
+    margin-top: 3vh;
+  }
+
+  .texto_livro {
+    font-size: 2.8vw;
+    line-height: 1.6;
+  }
+}

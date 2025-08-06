@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #454545;
+    overflow-x: hidden;
+}
+
+.square_header{
+    background-color: #2D2727;
+    width: 100vw;
+    height: 15vh;
+    z-index: 0;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.square_header .Titulo{
+    font-size: 5rem;
+    color: white;
+    padding-left: 1.5vw;
+    z-index: 1;
+}
+
+.square_header .Search{
+    width: 35vw;
+    height: 3vh;
+    position: absolute;
+    left: 40vw;
+    border-radius: 10px;
+}
+
+.square_header .link_usuario {
+    position: absolute;
+    left: 90vw;
+    top: 0;
+    height: 15vh;
+    display: flex;
+    align-items: center;
+}
+
+.square_header .link_usuario .usuario {
+    height: 100%;
+}
+
+.square_aside{
+    position: relative;
+    display: grid;
+    background-color: #2D2727;
+    width: 30vw;
+    height: 20vh;
+    color: white;
+    font-size: 2.5vh;
+    font-size: 2.5vw;
+    padding-left: 3vh;
+}
+
+.square_aside .Categoria{
+    padding-bottom: 4vh;
+}
+
+.square_main{
+    position: absolute;
+    width: 60vw;
+    height:80vh;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    margin-left: 35vw;
+    margin-top: 5vh;
+}
+
+.conteudo{
+    display: flex;
+}
+
+.Section_1{
+    display: flex;
+    width: 100vw;
+    height: 20vh;
+    background-color: gray;
+}
+
+@media screen and (max-width: 600px) {
+
+  .square_header {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+    justify-content: center;
+  }
+
+  .square_header .Titulo {
+    font-size: 2.5rem;
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .square_header .Search {
+    position: absolute;
+    width: 70vw;
+    margin: 10px 0 10px 5vw;
+  }
+
+  .square_header .link_usuario {
+    position: static;
+    justify-content: center;
+    margin-bottom: 10px;
+  }
+
+  .square_header .usuario {
+    height: 8vh;
+  }
+
+  .conteudo {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .square_aside {
+    width: 90vw;
+    height: auto;
+    text-align: center;
+    font-size: 1.2rem;
+    padding: 2vh;
+  }
+
+  .square_main {
+    position: static;
+    width: 90vw;
+    height: auto;
+    margin: 2vh auto;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2vh;
+  }
+
+  .square_main div img {
+    width: 100%;
+    height: auto;
+  }
+}

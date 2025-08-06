@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #454545;
+    overflow-x: hidden;
+}
+
+.Section_1{
+    display: flex;
+    width: 100vw;
+    height: 20vh;
+    background-color: gray;
+}
+
+.square_header{
+    background-color: #2D2727;
+    width: 100vw;
+    height: 15vh;
+    z-index: 0;
+    display: flex;
+    align-items: center;
+    position: relative;
+    color: white;
+}
+
+.square_header .Titulo{
+    font-size: 5vh;
+    font-size: 5vw;
+    padding-left: 1.5vw;
+    z-index: 1;
+}
+
+nav a{
+  text-decoration: none;
+  color: white;
+}
+
+.square_header .Recomendados{
+    position: relative;
+    margin-left: 45vw;
+    font-size: 2.5vh;
+    font-size: 2.5vw;
+}
+
+.square_header .Categorias{
+    margin-left: 2vw;
+    position: relative;
+    font-size: 2.5vh;
+    font-size: 2.5vw;
+}
+
+.square_site{
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10vh;
+    height: 75vh;
+}
+
+.square_site .square_main{
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    position: absolute;
+    width: 50vw;
+    height: 70vh;
+    margin-bottom: 10vh;
+    background-color: #353030;
+}
+
+.square_site .square_main .buy{
+    color: white;
+    font-size: 4vh;
+    font-size: 4vw;
+    margin-top: 13vh;
+}
+.square_site .square_main .square_harry{
+    position: absolute;
+    z-index: 1;
+    background-color: #302424;
+    width: 40vw;
+    height: 5vh;
+    margin-top: 35vh;
+    border-radius: 30px;
+}
+
+.square_site .square_main .square_harry .Spectrum{
+    margin-top: 1vh;
+    margin-left: 1vh;
+    color: white;
+    font-size: 1vh;
+    font-size: 1.5vw;
+}
+
+.square_site .square_main .Comprar{
+    color: white;
+    width: 20vw;
+    height: 5vh;
+    background-color: #2B3B4E;
+    border-radius: 30px;
+    display: flex;
+    position: absolute;
+    margin-top: 50vh;
+    padding-top: 1vh;
+    padding-left: 16vh;
+}
+
+@media screen and (max-width: 600px) {
+  .square_header {
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .square_header .Titulo {
+    font-size: 2rem;
+  }
+
+  .square_header nav {
+    margin-top: 10px;
+  }
+
+  .square_main {
+    padding: 20px;
+  }
+
+  .square_main h1 {
+    font-size: 2rem;
+  }
+
+  .square_main .book-info {
+    flex-direction: column;
+    align-items: center;
+    font-size: 0.9rem;
+  }
+
+  .square_main .buy-button {
+    width: 80%;
+    font-size: 1rem;
+  }
+}
